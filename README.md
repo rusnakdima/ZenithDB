@@ -2,7 +2,7 @@
 
 One console for every database you own.
 
-Bundle id: `com.tcs.zenithdb` · Default builds include Linux, Windows and Android. macOS is opt-in.
+Bundle id: `com.tcs.zenithdb` · Default platforms: Linux, Windows, Android (macOS opt-in) · **0.1.5 candidate** (`forge@d3094dc2`, `forge-ci@28e9b4c`)
 
 ## Features
 

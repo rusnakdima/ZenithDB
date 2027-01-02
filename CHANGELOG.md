@@ -4,6 +4,8 @@ All notable changes to ZenithDB are documented here.
 
 ## [Unreleased] – 0.1.5 candidate
 
+- Pinned `forge@d3094dc2`, `nosql_orm@151eba67` and `forge-ci@28e9b4c` (synced `ci/pinned-refs.env`) for dynamic selected table/connection headings in Explorer & Workbench, shared `output-block` Explorer views and empty-list Delete visibility guard.
+- Fixed Windows launcher exit-code propagation (`67eac29`).
 - Distinguish invalid SQLite statements from lost connections.
 - Select the requested ClickHouse database when opening a server connection.
 - Preserve Explorer results when cancelling a web confirmation and support reopening it.
